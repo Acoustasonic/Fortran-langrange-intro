@@ -1,0 +1,25 @@
+*.exe
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+*.log
+*.tmp
+*.bak
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Local course originals and extracted submissions.
+# These may include course-owned material or personal metadata, so the
+# public repository should track cleaned source/docs instead.
+archives/
+course_materials/
+**/submission/
+**/submission_duplicate/
+*.docx
+*.pptx
+*.pdf
+*.rar
+*.zip

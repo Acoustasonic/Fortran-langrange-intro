@@ -1,0 +1,5 @@
+&params
+  input_file = 'data/file2'
+  max_elements = 7
+/
+
