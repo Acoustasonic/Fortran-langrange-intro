@@ -1,0 +1,10 @@
+# n_features followed by coefficients.
+# Features: 1, sin(lat), cos(lon), sin(lat)*cos(lon), cos(2*lat), sin(lon)*cos(lat), lon_norm*lat_norm
+7
+300.0000000000004
+-4.471711363930925e-15
+3.196847923821682e-15
+2.5
+0.8000000000000046
+-4.416449269537543e-14
+1.002984875685062e-13

@@ -4,6 +4,7 @@ Coursework portfolio for an introductory Fortran and scientific computing course
 
 ## Highlights
 
+- **MiniESM Coupler**: a four-version Earth system coupling project covering serial field exchange, remapping, MPI halo exchange, and a PINN-style coordinate remapper.
 - **Final Fortran project**: reads data through `NAMELIST`, sorts integer and real arrays through one generic `interface`, and computes the post-sort dot product.
 - **MPI scientific computing examples**: Monte Carlo estimation of pi, point-to-point message passing, and Jacobi iteration with Cartesian process topology and halo exchange.
 - **Review notes**: ordered course index, fastest review route, chapter notes, and external reference links.
@@ -13,6 +14,7 @@ Coursework portfolio for an introductory Fortran and scientific computing course
 ```text
 assignments/                  # basic homework prompts and source code
 projects/
+  mini_esm_coupler/            # main portfolio project: v0-v3 coupler roadmap
   final_sort_dot_product/     # main coursework project
   jacobi_mpi/                 # MPI Jacobi iteration experiment
   mpi_message_passing/        # ring relay and non-blocking greeting example
@@ -29,6 +31,13 @@ tools/                        # local organization script
 `course_materials/`, `archives/`, and extracted `submission/` folders are kept locally for traceability but ignored by git because they may contain course-owned files or personal document metadata.
 
 ## Quick Start
+
+Build and run the serial MiniESM Coupler versions:
+
+```powershell
+cd projects/mini_esm_coupler
+powershell -ExecutionPolicy Bypass -File .\scripts\build_and_run_serial.ps1
+```
 
 The final project can be compiled with `gfortran`:
 

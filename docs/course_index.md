@@ -38,6 +38,7 @@ This file records the local course order after cleanup. Original lecture and pro
 
 | Project | Directory | Why It Matters |
 |---|---|---|
+| MiniESM Coupler | `projects/mini_esm_coupler/` | four-version extension: serial coupling, remapping, MPI halo exchange, and PINN-style coordinate remapping |
 | Final sorting and dot product | `projects/final_sort_dot_product/` | main coursework project: modules, generic interface, file input, `NAMELIST`, sorting, dot product |
 | Jacobi MPI | `projects/jacobi_mpi/` | scientific computing and MPI domain decomposition |
 | MPI message passing | `projects/mpi_message_passing/` | point-to-point MPI communication |

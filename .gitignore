@@ -8,6 +8,7 @@
 *.tmp
 *.bak
 __pycache__/
+build/
 .DS_Store
 Thumbs.db
 
