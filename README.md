@@ -59,7 +59,9 @@ mpirun -np 4 ./mcpi
 
 ## Study Path
 
-Start from `projects/final_sort_dot_product/`, then review `docs/review_outline.md`. Use `docs/course_index.md` for the ordered file map, `docs/chapter_notes.md` for chapter-level details, and `docs/external_resources.md` for supplemental references.
+For the coupler project, start with `projects/mini_esm_coupler/docs/concepts_from_zero_zh.md`. It explains the Fortran, coupler, MPI, remapping, and PINN-style concepts from scratch.
+
+For the original course sequence, start from `projects/final_sort_dot_product/`, then review `docs/review_outline.md`. Use `docs/course_index.md` for the ordered file map, `docs/chapter_notes.md` for chapter-level details, and `docs/external_resources.md` for supplemental references.
 
 ## Public Scope
 

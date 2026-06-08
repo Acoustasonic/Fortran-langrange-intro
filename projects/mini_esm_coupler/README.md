@@ -53,6 +53,16 @@ gfortran .\src\common\esm_kinds.f90 .\src\common\grid_mod.f90 .\src\common\field
 - MPI concepts: rank-local subdomains, halo cells, neighbor exchange
 - modern extension: coordinate-network remapping as a PINN-style surrogate
 
+## Learning Notes
+
+If you need to re-learn the concepts from scratch, start with:
+
+```text
+docs/concepts_from_zero_zh.md
+```
+
+It explains the Fortran basics, coupler workflow, MPI pieces, remapping methods, and PINN-style extension used in this project.
+
 ## Relation To Real Couplers
 
 This is not a replacement for ESMF/NUOPC, OASIS3-MCT, C-Coupler, or YAC. It is a teaching prototype that mirrors the core ideas:
